@@ -10,7 +10,7 @@
 ¿Qué modo de transporte perdió más pasajeros en 2020, en porcentaje?
 
 ## 💡 El hallazgo
-Entre enero y noviembre de 2020, el metro fue el modo de transporte que registró la mayor pérdida de pasajeros, con una disminución del 50,7 %.
+Entre enero y noviembre de 2020, el metro fue el modo de transporte que registró la mayor pérdida de pasajeros, con una disminución del 50,7 %. Diciembre se excluyó del análisis porque el conjunto de datos solo contiene registros de ese mes para la línea A del metro, por lo que la información está incompleta y no permite una comparación equivalente.
 
 ![Nuestro gráfico](modelo/[nombre-del-grafico].png)
 
