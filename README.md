@@ -67,15 +67,15 @@ Lo que no hice
 No inventé ningún dato: las cifras salen todas del CSV.
 No expliqué por qué la Línea L (Arví) cayó 70 %. Dije que podía ser por su carácter turístico, pero eso es una hipótesis que deben verificar ustedes.
 No saqué conclusiones fuertes sobre qué modo "perdió más", porque la diferencia entre modos es menor de 5 puntos.
-- 
+
 - **Lo que verificamos nosotros:** [la cifra que comprobamos y cómo]
 
 ## 📣 Nuestra recomendación
-[¿Qué debería hacer la ciudad con este hallazgo?]
+Recomendamos que la ciudad haga un seguimiento mensual de la recuperación de pasajeros por modo y línea, comparando cada mes con el mismo mes de 2019. Dado que el metro registró la mayor caída porcentual (50,7 % entre enero y noviembre de 2020) y es el modo que más pasajeros moviliza, debería ser una prioridad en los planes de recuperación de la demanda, sin descuidar los demás modos, que también cayeron más de 46 %.
 
 
 ## 🧠 Lo que aprendimos
-[Una o dos frases.]
 
+Aprendimos que, para comparar años de forma justa, hay que usar los mismos meses y revisar si faltan datos antes de sacar conclusiones. También que la IA ayuda a analizar más rápido, pero el equipo debe verificar las cifras y distinguir entre lo observado en los datos y lo estimado por un modelo.
 ---
 **Datos:** ver [`datos/README.md`](datos/README.md) para las fuentes y licencias.
