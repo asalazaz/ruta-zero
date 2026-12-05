@@ -1,6 +1,5 @@
 # 🦈 Ruta Zero · Data Tank Medellín
 
-> ✏️ **Instrucciones:** este README es la cara de su proyecto. Reemplacen todo lo que está entre [corchetes]. Para editar: clic en el lápiz ✏️ arriba a la derecha › escriban › **Commit changes**. Borren este recuadro cuando terminen.
 
 **Encargo:** Metro
 **Equipo:** @asalazaz Anderson salazar (Capitán del repo) · @mikemg89 Mayckoll Gudiño
