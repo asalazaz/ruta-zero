@@ -6,6 +6,8 @@
  (Domador de la IA) · Luis Gabriel Céspedes @lgcelo)
 Maria Alejandra Tavera @malejataverabusiness (Analista) · Jessica Mora (jamora1896)
 Heidy Tirado @hadytg23-glitch (Anfitrión)
+
+
 **Taller:** Data Tank · EstudIA · Universidad EAFIT · 5 de diciembre de 2026
 
 ## ❓ La pregunta
@@ -24,6 +26,7 @@ Entre enero y noviembre de 2020, el metro fue el modo de transporte que registr�
 ## 🤖 El modelo
 - **Ruta:** 🌿 Brote (Python)
 - **Qué predice:**
+  
 Pasajeros esperados en 2020: 183,768,552
 Pasajeros reales en 2020:    87,497,406
 Pasajeros perdidos:          96,271,148
