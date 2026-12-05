@@ -24,7 +24,11 @@ Entre enero y noviembre de 2020, el metro fue el modo de transporte que registr�
 
 ## 🤖 El modelo
 - **Ruta:** 🌿 Brote (Python)
-- **Qué predice:** [...]
+- **Qué predice:**
+Pasajeros esperados en 2020: 183,768,552
+Pasajeros reales en 2020:    87,497,406
+Pasajeros perdidos:          96,271,148
+
 - **Con qué pistas:** Tendencia y la temporada
 - **Qué tan bien funciona:** En 2019 el modelo se equivocó en promedio 13.1 % cada mes
 - **Archivos:** https://github.com/asalazaz/ruta-zero/blob/main/rutas/brote_metro.ipynb
