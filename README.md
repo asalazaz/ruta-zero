@@ -68,7 +68,29 @@ No inventé ningún dato: las cifras salen todas del CSV.
 No expliqué por qué la Línea L (Arví) cayó 70 %. Dije que podía ser por su carácter turístico, pero eso es una hipótesis que deben verificar ustedes.
 No saqué conclusiones fuertes sobre qué modo "perdió más", porque la diferencia entre modos es menor de 5 puntos.
 
-- **Lo que verificamos nosotros:** [la cifra que comprobamos y cómo]
+- **Lo que verificamos nosotros:**
+Pasajeros perdidos en 2020 por modo de transporte · Metro de Medellín					
+Año base	2019	Año pandemia	2020	Hasta el mes	11
+					
+Modo	Pasajeros año base	Pasajeros año pandemia	Pasajeros perdidos	Caída %	
+Metro	175.167.326	86.365.512	88.801.814	50,7%	
+Tranvía	9.188.087	4.602.681	4.585.406	49,9%	
+Metroplús	26.622.618	13.541.222	13.081.396	49,1%	
+Metrocable	13.407.216	6.991.076	6.416.140	47,9%	
+Buses integrados	33.887.871	18.214.626	15.673.245	46,3%	
+Todo el sistema	258.273.118	129.715.117	128.558.001	49,8%	
+					
+Notas					
+Fuente: metro_pasajeros_mensual.csv (hoja Datos), subido por el equipo. Los valores se calculan con SUMIFS sobre esa hoja.					
+Se compara enero a noviembre de 2020 contra el mismo periodo de 2019, porque diciembre de 2020 solo existe para la Línea A.					
+Supuesto: 2020 habría sido igual a 2019 (sin crecimiento). El modelo del cuaderno proyecta crecimiento y da cifras algo mayores.					
+Las celdas amarillas (año base, año pandemia, mes límite) se pueden cambiar y todo se recalcula.					
+Las diferencias entre modos son pequeñas (menos de 5 puntos); no las traten como concluyentes.			
+
+
+<img width="998" height="653" alt="image" src="https://github.com/user-attachments/assets/7ad7b7c8-4bf4-41d9-8edc-97c505f18633" />
+
+  
 
 ## 📣 Nuestra recomendación
 Recomendamos que la ciudad haga un seguimiento mensual de la recuperación de pasajeros por modo y línea, comparando cada mes con el mismo mes de 2019. Dado que el metro registró la mayor caída porcentual (50,7 % entre enero y noviembre de 2020) y es el modo que más pasajeros moviliza, debería ser una prioridad en los planes de recuperación de la demanda, sin descuidar los demás modos, que también cayeron más de 46 %.
