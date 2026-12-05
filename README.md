@@ -23,10 +23,10 @@ Entre enero y noviembre de 2020, el metro fue el modo de transporte que registr�
 
 
 ## 🤖 El modelo
-- **Ruta:** [🌱 Semilla (Sheets) · 🌿 Brote (Python) · 🌳 Árbol]
+- **Ruta:** 🌿 Brote (Python)
 - **Qué predice:** [...]
-- **Con qué pistas:** [...]
-- **Qué tan bien funciona:** [se equivoca en promedio ___ / su AUC es ___ / su R² es ___]
+- **Con qué pistas:** Tendencia y la temporada
+- **Qué tan bien funciona:** En 2019 el modelo se equivocó en promedio 13.1 % cada mes
 - **Archivos:** https://github.com/asalazaz/ruta-zero/blob/main/rutas/brote_metro.ipynb
 
 ## ✅ IA y verificación
