@@ -85,10 +85,8 @@ Fuente: metro_pasajeros_mensual.csv (hoja Datos), subido por el equipo. Los valo
 Se compara enero a noviembre de 2020 contra el mismo periodo de 2019, porque diciembre de 2020 solo existe para la Línea A.					
 Supuesto: 2020 habría sido igual a 2019 (sin crecimiento). El modelo del cuaderno proyecta crecimiento y da cifras algo mayores.					
 Las celdas amarillas (año base, año pandemia, mes límite) se pueden cambiar y todo se recalcula.					
-Las diferencias entre modos son pequeñas (menos de 5 puntos); no las traten como concluyentes.			
-
-
-<img width="998" height="653" alt="image" src="https://github.com/user-attachments/assets/7ad7b7c8-4bf4-41d9-8edc-97c505f18633" />
+Las diferencias entre modos son pequeñas (menos de 5 puntos); no las traten como concluyentes.					
+<img width="998" height="698" alt="image" src="https://github.com/user-attachments/assets/dcc59d8a-c7e1-4b2d-b697-b66a8dcf8c55" />
 
   
 
