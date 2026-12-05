@@ -27,7 +27,7 @@ Entre enero y noviembre de 2020, el metro fue el modo de transporte que registr�
 - **Qué predice:** [...]
 - **Con qué pistas:** [...]
 - **Qué tan bien funciona:** [se equivoca en promedio ___ / su AUC es ___ / su R² es ___]
-- **Archivos:** [enlace a la hoja o el notebook en la carpeta `modelo/`]
+- **Archivos:** https://github.com/asalazaz/ruta-zero/blob/main/rutas/brote_metro.ipynb
 
 ## ✅ IA y verificación
 - **Lo que hizo Claude:** [...]
