@@ -67,8 +67,6 @@ Lo que no hice
 No inventé ningún dato: las cifras salen todas del CSV.
 No expliqué por qué la Línea L (Arví) cayó 70 %. Dije que podía ser por su carácter turístico, pero eso es una hipótesis que deben verificar ustedes.
 No saqué conclusiones fuertes sobre qué modo "perdió más", porque la diferencia entre modos es menor de 5 puntos.
-
-Siguiendo la regla de oro del taller, la IA propone y el equipo verifica. Una buena verificación sería abrir la hoja Datos, filtrar la Línea A en 2019 y confirmar a mano que suma 165.708.995.
 - 
 - **Lo que verificamos nosotros:** [la cifra que comprobamos y cómo]
 
