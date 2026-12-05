@@ -10,7 +10,7 @@
 ¿Qué modo de transporte perdió más pasajeros en 2020, en porcentaje?
 
 ## 💡 El hallazgo
-[La respuesta en una frase con su número. Ejemplo: "Un atropello tiene 7 veces más probabilidad de terminar con muertos que un choque."]
+Entre enero y noviembre de 2020, el metro fue el modo de transporte que registró la mayor pérdida de pasajeros, con una disminución del 50,7 %.
 
 ![Nuestro gráfico](modelo/[nombre-del-grafico].png)
 
