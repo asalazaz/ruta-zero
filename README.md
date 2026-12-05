@@ -14,8 +14,9 @@ Heidy Tirado @hadytg23-glitch (Anfitrión)
 
 ## 💡 El hallazgo
 Entre enero y noviembre de 2020, el metro fue el modo de transporte que registró la mayor pérdida de pasajeros, con una disminución del 50,7 %. Diciembre se excluyó del análisis porque el conjunto de datos solo contiene registros de ese mes para la línea A del metro, por lo que la información está incompleta y no permite una comparación equivalente.
+<img width="545" height="359" alt="image" src="https://github.com/user-attachments/assets/83471f86-50be-44cc-b864-5b217fa415ae" />
+<img width="542" height="359" alt="Grafico 1" src="https://github.com/user-attachments/assets/757cc291-bc37-4097-9968-575a2a19430e" />
 
-![Nuestro gráfico](modelo/[nombre-del-grafico].png)
 
 ## 🤖 El modelo
 - **Ruta:** [🌱 Semilla (Sheets) · 🌿 Brote (Python) · 🌳 Árbol]
