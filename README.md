@@ -28,6 +28,8 @@ Entre enero y noviembre de 2020, el metro fue el modo de transporte que registr�
 ## 📣 Nuestra recomendación
 [¿Qué debería hacer la ciudad con este hallazgo?]
 
+##COLAB= https://colab.research.google.com/drive/1qHUhi5SrEnLsj8KrhdERtF8PuGvPORuj#scrollTo=JIDPPAGVnIK6
+
 ## 🧠 Lo que aprendimos
 [Una o dos frases.]
 
