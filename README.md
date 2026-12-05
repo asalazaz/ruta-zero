@@ -33,7 +33,40 @@ Pasajeros perdidos:          96,271,148
 - **Archivos:** https://github.com/asalazaz/ruta-zero/blob/main/rutas/brote_metro.ipynb
 
 ## ✅ IA y verificación
-- **Lo que hizo Claude:** [...]
+- **Lo que hizo Claude:**
+
+1. Leí y revisé los datos
+
+Abrí el CSV y vi que tiene 1.282 filas, donde cada fila es un mes de una línea. También encontré tres cosas que afectan el análisis:
+
+La columna tipo (Metro, Metrocable, etc.) no la usaba el cuaderno.
+Falta diciembre de 2020 en todas las líneas menos en la Línea A.
+Algunas líneas nacieron después de 2011, y sus ceros iniciales no son caídas de pasajeros sino meses en que aún no operaban.
+2. Ejecuté el cuaderno
+
+Corrí la lógica del cuaderno con sus datos. Entrené un modelo de regresión con 2011-2019, que aprende la tendencia y la temporada, y lo usé para predecir 2020 como si no hubiera pandemia. La diferencia con lo real son los pasajeros perdidos. El resultado fue 96 millones para la Línea A, con un error del modelo de 13,1 % en 2019.
+
+3. Comparé los dos archivos
+
+El segundo CSV resultó idéntico al primero, fila por fila. Se lo dije para que no pensaran que habían corregido algo.
+
+4. Respondí la pregunta 1 con otro método
+
+Para comparar modos no usé el modelo, porque varias líneas no tienen suficiente historia. Comparé enero a noviembre de 2020 contra el mismo periodo de 2019. Dejé fuera diciembre para que ninguna línea quedara con un mes de menos.
+
+Este método supone que 2020 habría sido igual a 2019, sin crecimiento. Por eso da una pérdida un poco menor que la del modelo, y es una limitación que conviene mencionar en el README.
+
+5. Armé la hoja de cálculo
+
+Puse el CSV en una hoja y construí las tablas con fórmulas que lo leen, en vez de pegar números calculados aparte. Así cualquiera del equipo puede auditar cada cifra, y las celdas amarillas permiten cambiar los años. Después recalculé el libro, no hubo errores en las 80 fórmulas, y comprobé que los totales coincidieran con mi análisis anterior.
+
+Lo que no hice
+No inventé ningún dato: las cifras salen todas del CSV.
+No expliqué por qué la Línea L (Arví) cayó 70 %. Dije que podía ser por su carácter turístico, pero eso es una hipótesis que deben verificar ustedes.
+No saqué conclusiones fuertes sobre qué modo "perdió más", porque la diferencia entre modos es menor de 5 puntos.
+
+Siguiendo la regla de oro del taller, la IA propone y el equipo verifica. Una buena verificación sería abrir la hoja Datos, filtrar la Línea A en 2019 y confirmar a mano que suma 165.708.995.
+- 
 - **Lo que verificamos nosotros:** [la cifra que comprobamos y cómo]
 
 ## 📣 Nuestra recomendación
