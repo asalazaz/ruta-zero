@@ -77,5 +77,6 @@ Recomendamos que la ciudad haga un seguimiento mensual de la recuperación de pa
 ## 🧠 Lo que aprendimos
 
 Aprendimos que, para comparar años de forma justa, hay que usar los mismos meses y revisar si faltan datos antes de sacar conclusiones. También que la IA ayuda a analizar más rápido, pero el equipo debe verificar las cifras y distinguir entre lo observado en los datos y lo estimado por un modelo.
+
 ---
 **Datos:** ver [`datos/README.md`](datos/README.md) para las fuentes y licencias.
